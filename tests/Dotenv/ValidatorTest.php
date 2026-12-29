@@ -269,6 +269,8 @@ final class ValidatorTest extends TestCase
             ['INVALID_SOMETHING'],
             ['INVALID_EMPTY'],
             ['INVALID_EMPTY_STRING'],
+            ['INVALID_SPACES'],
+            ['INVALID_TABS_AND_NEWLINES'],
             ['INVALID_NULL'],
             ['INVALID_NUMBER_POSITIVE'],
             ['INVALID_NUMBER_NEGATIVE'],
